@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Vila Del Rey Anexo · Nova Lima</title>
+<meta name="description" content="Lotes a partir de 1.000 m² em condomínio fechado em Nova Lima, a 5 minutos do Vila da Serra. Consulte disponibilidade.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Vila Del Rey Anexo · Nova Lima">
+<meta property="og:description" content="Lotes a partir de 1.000 m², entre a natureza e a cidade. A 5 minutos do Vila da Serra.">
+<meta property="og:image" content="https://viladelreyanexo.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="theme-color" content="#F7F4EE">
+<base href="../">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+
+
+<style>
+:root{
+  --bg:#F7F4EE; --white:#FFFFFF; --sand:#EDE7DC; --stone:#8B8479; --ink:#2A2925; --soft:#5C5A54;
+  --olive:#8C7A45; --line:rgba(42,41,37,.14);
+  --serif:'Cormorant Garamond',Georgia,serif; --sans:Jost,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1320px;margin:0 auto;padding:0 6vw}
+.narrow{max-width:860px;margin:0 auto;padding:0 6vw;text-align:center}
+.over{font-size:11px;font-weight:400;letter-spacing:.38em;text-transform:uppercase;color:var(--stone)}
+h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;letter-spacing:-.005em}
+h2{font-size:clamp(38px,5.2vw,68px)}
+em{font-style:italic}
+.txt{color:var(--soft);font-size:17px;max-width:520px}
+section{padding:150px 0}
+
+/* links e botões */
+.link{display:inline-flex;align-items:center;gap:14px;font-size:12px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);padding-bottom:8px;border-bottom:1px solid var(--ink);transition:gap .3s,color .3s,border-color .3s}
+.link:hover{gap:22px;color:var(--olive);border-color:var(--olive)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--sans);font-size:12px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;padding:20px 34px;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;transition:all .3s}
+.btn:hover{background:var(--ink);color:var(--bg)}
+.btn.fill{background:var(--olive);border-color:var(--olive);color:#fff}
+.btn.fill:hover{background:var(--ink);border-color:var(--ink)}
+.btn svg{width:17px;height:17px}
+
+/* topo */
+.top{position:fixed;top:0;left:0;right:0;z-index:30;padding:26px 0;transition:all .4s}
+.top.solid{background:rgba(247,244,238,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:16px 0;box-shadow:0 1px 0 var(--line)}
+.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+.mark{line-height:1}
+.mark b{display:block;font-family:var(--serif);font-weight:400;font-size:21px;letter-spacing:.2em}
+.mark span{font-size:9px;letter-spacing:.5em;text-transform:uppercase;color:var(--stone)}
+.menu{display:flex;gap:40px}
+.menu a{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);transition:color .3s}
+.menu a:hover{color:var(--ink)}
+.pitchon{justify-self:end;text-align:right;line-height:1}
+.pitchon img{height:46px;width:auto}
+.pitchon .wm{font-family:var(--serif);font-size:19px;letter-spacing:.32em;font-weight:400}
+.pitchon small{display:block;font-size:8px;letter-spacing:.55em;color:var(--stone);margin-top:5px}
+
+/* hero */
+.hero{padding:170px 0 0;text-align:center}
+.hero h1{font-size:clamp(50px,8.4vw,124px);margin:28px auto 0;max-width:1100px}
+.hero h1 em{color:var(--olive)}
+.hero .sub{margin:30px auto 0;color:var(--soft);max-width:540px;font-size:18px;padding:0 6vw}
+.hero .actions{margin-top:44px;display:flex;justify-content:center;gap:40px;flex-wrap:wrap}
+.band{margin-top:90px;padding:0 3vw}
+.band .media{position:relative;height:82vh;min-height:520px;overflow:hidden}
+.band video{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
+.band .tag{position:absolute;left:28px;bottom:24px;color:#fff;font-size:10px;letter-spacing:.34em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+
+/* manifesto */
+.manifesto p.big{font-family:var(--serif);font-size:clamp(28px,3.4vw,44px);line-height:1.32;font-weight:300;color:var(--ink);margin-top:34px}
+.manifesto p.big em{color:var(--olive)}
+.facts{display:flex;justify-content:center;margin-top:80px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.facts div{flex:1;padding:34px 20px;text-align:center;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-family:var(--serif);font-weight:300;font-size:38px;line-height:1.1}
+.facts span{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--stone)}
+
+/* duas imagens */
+.duo{display:grid;grid-template-columns:7fr 5fr;gap:4vw;align-items:end}
+.duo figure:nth-child(2){margin-bottom:14vh}
+figure img{width:100%;object-fit:cover}
+.duo figure:first-child img{aspect-ratio:4/5}
+.duo figure:nth-child(2) img{aspect-ratio:3/4}
+figcaption{display:flex;justify-content:space-between;margin-top:16px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--stone)}
+.duo-txt{display:grid;grid-template-columns:5fr 7fr;gap:4vw;margin-bottom:90px;align-items:end}
+
+/* imagem cheia */
+.full{position:relative;height:96vh;min-height:560px;overflow:hidden;padding:0}
+.full img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;will-change:transform}
+.full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(20,20,16,.55))}
+.full .cap{position:absolute;left:6vw;right:6vw;bottom:70px;z-index:2;color:#fff}
+.full h2{max-width:760px}
+.full .over{color:rgba(255,255,255,.8)}
+
+/* localização */
+.loc{background:var(--white)}
+.loc .grid{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}
+.dist{list-style:none;margin-top:50px}
+.dist li{display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
+.dist li:first-child{border-top:1px solid var(--line)}
+.dist li b{font-family:var(--serif);font-weight:300;font-size:30px;letter-spacing:0;text-transform:none;color:var(--ink)}
+.loc img{aspect-ratio:4/5;object-fit:cover;object-position:50% 85%;width:100%}
+
+/* condições */
+.cond{background:var(--sand);text-align:center;padding:130px 0}
+.cond .row{display:flex;justify-content:center;gap:7vw;margin:60px 0 56px;flex-wrap:wrap}
+.cond .row div b{display:block;font-family:var(--serif);font-weight:300;font-size:64px;line-height:1}
+.cond .row div span{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--stone)}
+
+/* contato */
+.contato{text-align:center}
+.contato h2 em{color:var(--olive)}
+.contato .who{margin-top:56px;display:inline-flex;flex-direction:column;align-items:center;gap:6px}
+.contato .who b{font-family:var(--serif);font-weight:400;font-size:28px}
+.contato .who span{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--stone)}
+.contato .actions{margin-top:40px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+
+footer{border-top:1px solid var(--line);padding:56px 0 110px;font-size:12px;color:var(--stone)}
+footer .row{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
+
+/* barra fixa no celular */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(247,244,238,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .4s}
+.dock.on{transform:none}
+.dock .btn{width:100%;padding:17px}
+
+/* entrada suave */
+.rv{opacity:0;transform:translateY(24px);transition:opacity 1.2s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+.d1{transition-delay:.15s}.d2{transition-delay:.3s}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
+
+/* gerador (versão corretores) */
+.gen{position:fixed;inset:0;z-index:60;background:rgba(42,41,37,.55);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:18px;overflow:auto}
+.gen[hidden]{display:none}
+.gen-box{background:var(--bg);padding:46px 40px;max-width:540px;width:100%}
+.gen-box h2{font-size:40px;margin:16px 0 12px}
+.gen-box label{display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--stone);margin-top:20px}
+.gen-box input{width:100%;margin-top:8px;padding:12px 0;border:0;border-bottom:1px solid var(--line);font:inherit;font-size:18px;background:transparent;border-radius:0}
+.gen-box input:focus{outline:0;border-color:var(--olive)}
+#gen-out{margin-top:26px}
+#gen-out input{font-size:13px;border:1px solid var(--line);padding:12px;background:#fff}
+.gen-box .btn{margin-top:14px;width:100%}
+
+@media (max-width:900px){
+  section{padding:100px 0}
+  .menu{display:none}
+  .top .wrap{grid-template-columns:1fr auto}
+  .mark b{font-size:17px}
+  .pitchon img{height:38px}
+  .hero{padding-top:140px}
+  .hero .actions{flex-direction:column;align-items:center;gap:26px}
+  .band{margin-top:60px;padding:0}
+  .band .media{height:78svh}
+  .facts{flex-direction:column}
+  .facts div{border-right:0;border-bottom:1px solid var(--line)}
+  .facts div:last-child{border-bottom:0}
+  .duo,.duo-txt,.loc .grid{grid-template-columns:1fr;gap:40px}
+  .duo-txt{margin-bottom:50px}
+  .duo figure:nth-child(2){margin-bottom:0;width:72%;margin-left:auto}
+  .full{height:80svh}
+  .full .cap{bottom:44px}
+  .cond .row{gap:40px}
+  .dock{display:block}
+}
+</style>
+</head>
+<body data-modo="corretor">
+
+<header class="top" id="top">
+  <div class="wrap">
+    <a class="mark" href="#"><b>VILA DEL REY</b><span>Anexo · Nova Lima</span></a>
+    <nav class="menu"><a href="#lugar">O lugar</a><a href="#localizacao">Localização</a><a href="#contato">Contato</a></nav>
+    <div class="pitchon" id="pitchon-logo"><img src="img/pitchon.png" alt="Pitchon Imóveis"></div>
+  </div>
+</header>
+
+<section class="hero" style="padding-bottom:0">
+  <div class="over rv">Condomínio fechado · Nova Lima · MG</div>
+  <h1 class="rv d1">Viver no alto,<br><em>perto de tudo.</em></h1>
+  <p class="sub rv d2">Lotes a partir de 1.000 m² entre a natureza e a cidade, a cinco minutos do Vila da Serra.</p>
+  <div class="actions rv d2">
+    <a class="link js-wa" data-msg="info" href="#">Fale comigo <span>→</span></a>
+    <a class="link" href="#lugar">Conheça o lugar <span>↓</span></a>
+  </div>
+  <div class="band rv">
+    <div class="media">
+      <video autoplay muted loop playsinline preload="auto" poster="img/hero-v.jpg"><source src="img/hero-v.mp4" type="video/mp4"></video>
+      <div class="tag">Imagens reais · Vila Del Rey Anexo</div>
+    </div>
+  </div>
+</section>
+
+<section class="manifesto" id="lugar">
+  <div class="narrow">
+    <div class="over rv">O lugar</div>
+    <p class="big rv d1">Uma das últimas áreas residenciais da região. Ruas prontas, mata preservada ao redor e a vista aberta para as montanhas, <em>com a cidade a poucos minutos.</em></p>
+  </div>
+  <div class="wrap">
+    <div class="facts rv d2">
+      <div><b>1.000 m²</b><span>Lotes a partir de</span></div>
+      <div><b>5 min</b><span>Do Vila da Serra</span></div>
+      <div><b>24h</b><span>Portaria e segurança</span></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0">
+  <div class="wrap">
+    <div class="duo-txt">
+      <h2 class="rv">Vizinhança<br><em>consolidada.</em></h2>
+      <p class="txt rv d1">Casas de alto padrão já construídas e moradores vivendo no condomínio. Você não compra um projeto: escolhe o seu lugar num endereço que já existe.</p>
+    </div>
+    <div class="duo">
+      <figure class="rv"><img src="img/v_condominio3.jpg" alt="Condomínio com o Vila da Serra ao fundo" loading="lazy"><figcaption><span>O condomínio</span><span>01</span></figcaption></figure>
+      <figure class="rv d1"><img src="img/v_casa1.jpg" alt="Casa de alto padrão no condomínio" loading="lazy"><figcaption><span>Arquitetura</span><span>02</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="full">
+  <img class="px" src="img/v_lotes.jpg" alt="Vista aérea dos lotes e casas" loading="lazy">
+  <div class="cap">
+    <div class="over rv">Lotes a partir de 1.000 m²</div>
+    <h2 class="rv d1" style="margin-top:16px">Espaço para a casa<br><em>que você imaginou.</em></h2>
+  </div>
+</section>
+
+<section class="loc" id="localizacao">
+  <div class="wrap grid">
+    <div>
+      <div class="over rv">Localização</div>
+      <h2 class="rv d1" style="margin-top:20px">A natureza ao redor.<br><em>A cidade ao lado.</em></h2>
+      <ul class="dist rv d2">
+        <li>Vila da Serra<b>5 min</b></li>
+        <li>Seis Pistas<b>5 min</b></li>
+        <li>BH Shopping<b>5 min</b></li>
+        <li>Serena Mall<b>Ao lado</b></li>
+        <li>MG-030 · BR-040<b>Acesso direto</b></li>
+      </ul>
+    </div>
+    <img class="rv d1" src="img/h_cidade.jpg" alt="Skyline do Vila da Serra" loading="lazy">
+  </div>
+</section>
+
+<section class="cond">
+  <div class="narrow">
+    <div class="over rv">Condições</div>
+    <h2 class="rv d1" style="margin-top:20px">Pagamento direto<br><em>com o loteador.</em></h2>
+    <div class="row rv d2">
+      <div><b>12x</b><span>Correção IPCA</span></div>
+      <div><b>24x</b><span>Parcelamento</span></div>
+      <div><b>36x</b><span>Parcelamento</span></div>
+    </div>
+    <a class="link js-wa rv" data-msg="cond" href="#">Consulte condições e disponibilidade <span>→</span></a>
+  </div>
+</section>
+
+<section class="contato" id="contato">
+  <div class="narrow">
+    <div class="over rv">Contato</div>
+    <h2 class="rv d1" style="margin-top:20px">Fale comigo direto.<br><em>Te passo todas as informações.</em></h2>
+    <p class="txt rv d2" style="margin:26px auto 0">Planta, disponibilidade, valores e visita ao condomínio. Tudo pelo WhatsApp, sem formulário.</p>
+    <div class="who rv d2"><span>Atendimento</span><b id="ct-nome">Corretor parceiro</b><span id="ct-info">Pitchon Imóveis</span></div>
+    <div class="actions rv d2">
+      <a class="btn fill js-wa" data-msg="info" href="#"><svg viewBox="0 0 32 32" fill="currentColor"><use href="#i-wa"/></svg>Conversar no WhatsApp</a>
+      <a class="btn js-wa" data-msg="visita" href="#">Agendar visita</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="row">
+      <div class="mark"><b>VILA DEL REY</b><span>Anexo · Nova Lima</span></div>
+      <div class="pitchon" id="pitchon-logo2"><img src="img/pitchon.png" alt="Pitchon Imóveis"></div>
+    </div>
+    <p class="disc">Imagens reais do empreendimento, de caráter ilustrativo. Valores, condições e disponibilidade sujeitos a alteração e confirmados no atendimento. Este não é o site oficial do empreendimento.</p>
+  </div>
+</footer>
+
+<div class="dock" id="dock"><a class="btn fill js-wa" data-msg="info" href="#"><svg viewBox="0 0 32 32" fill="currentColor"><use href="#i-wa"/></svg>Fale comigo no WhatsApp</a></div>
+
+<div id="gerador" class="gen" hidden>
+  <div class="gen-box">
+    <div class="over">Para corretores · Pitchon Imóveis</div>
+    <h2>Gere o seu link do <em>Vila Del Rey Anexo</em></h2>
+    <p class="txt">Preencha uma vez. O link sai com o seu WhatsApp: todo contato do cliente cai direto com você.</p>
+    <form id="form-gen">
+      <label>Seu nome<input name="n" required placeholder="Ex.: Ana Souza"></label>
+      <label>Seu WhatsApp com DDD<input name="w" required inputmode="tel" placeholder="(31) 99999-9999"></label>
+      <button class="btn fill" type="submit">Gerar meu link</button>
+    </form>
+    <div id="gen-out" hidden>
+      <input id="gen-link" readonly onclick="this.select()">
+      <button class="btn" id="gen-copy" type="button">Copiar link</button>
+      <a class="btn fill" id="gen-share" target="_blank" rel="noopener">Enviar para um cliente</a>
+      <a class="btn" id="gen-ver">Ver como o cliente vê</a>
+    </div>
+  </div>
+</div>
+
+<svg width="0" height="0" style="position:absolute"><symbol id="i-wa" viewBox="0 0 32 32"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.3.6 4.5 1.8 6.4L3 29l7.2-2c1.8 1 3.8 1.5 5.8 1.5 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23.2c-1.9 0-3.7-.5-5.3-1.4l-.4-.2-4.3 1.1 1.2-4.1-.3-.4c-1-1.6-1.6-3.5-1.6-5.5C5.3 9.9 10.1 5.2 16 5.2s10.7 4.7 10.7 10.5S21.9 26.2 16 26.2zm5.9-7.9c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.2 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></symbol></svg>
+
+<script>
+/* ===================== EDITE AQUI ===================== */
+const CONFIG = {
+  meuWhatsApp: '',
+  meuNome: '',
+  meuCreci: '',
+  logoPitchon: 'img/pitchon.png'
+};
+const MENSAGENS = {
+  info:   'Olá! Vi a apresentação do Vila Del Rey Anexo e gostaria de receber as informações.',
+  cond:   'Olá! Vi a apresentação do Vila Del Rey Anexo e gostaria de consultar condições e disponibilidade.',
+  visita: 'Olá! Vi a apresentação do Vila Del Rey Anexo e gostaria de agendar uma visita.'
+};
+/* ====================================================== */
+
+const MODO = document.body.dataset.modo;            // 'captador' ou 'corretor'
+const so = v => (v || '').replace(/\D/g, '');
+const com55 = v => (v && !v.startsWith('55')) ? '55' + v : v;
+const fmt = w => { const d = w.slice(2); return '(' + d.slice(0,2) + ') ' + d.slice(2,-4) + '-' + d.slice(-4); };
+
+let WHATS = CONFIG.meuWhatsApp;
+if (MODO === 'corretor') {
+  const p = new URLSearchParams(location.search);
+  WHATS = com55(so(p.get('w')));
+  const nome = (p.get('n') || '').slice(0, 40);
+  document.getElementById('ct-nome').textContent = nome || 'Corretor parceiro';
+  document.getElementById('ct-info').textContent = WHATS ? 'Pitchon Imóveis · ' + fmt(WHATS) : 'Pitchon Imóveis';
+  if (!WHATS) document.getElementById('gerador').hidden = false;
+} else {
+  document.getElementById('ct-nome').textContent = CONFIG.meuNome;
+  document.getElementById('ct-info').textContent = 'Pitchon Imóveis · ' + CONFIG.meuCreci;
+}
+if (CONFIG.logoPitchon) ['pitchon-logo','pitchon-logo2'].forEach(id => {
+  document.getElementById(id).innerHTML = '<img src="' + CONFIG.logoPitchon + '" alt="Pitchon Imóveis">';
+});
+
+const linkWa = t => 'https://wa.me/' + WHATS + '?text=' + encodeURIComponent(t);
+document.querySelectorAll('.js-wa').forEach(a => {
+  const t = a.dataset.msg;
+  a.href = linkWa(MENSAGENS[t]); a.target = '_blank'; a.rel = 'noopener';
+  a.addEventListener('click', () => { if (window.fbq && MODO === 'captador') fbq('track', 'Lead', {content_name: 'VDRA - ' + t}); });
+});
+
+/* gerador de link (versão corretores) */
+document.getElementById('form-gen').addEventListener('submit', e => {
+  e.preventDefault();
+  const f = new FormData(e.target);
+  const link = location.origin + location.pathname + '?n=' + encodeURIComponent(f.get('n').trim()) + '&w=' + com55(so(f.get('w')));
+  document.getElementById('gen-link').value = link;
+  document.getElementById('gen-share').href = 'https://wa.me/?text=' + encodeURIComponent('Separei esta oportunidade para você: lotes a partir de 1.000 m² no Vila Del Rey Anexo, em Nova Lima, a 5 minutos do Vila da Serra. Dá uma olhada: ' + link);
+  document.getElementById('gen-ver').href = link;
+  document.getElementById('gen-out').hidden = false;
+});
+document.getElementById('gen-copy').addEventListener('click', async () => {
+  const v = document.getElementById('gen-link').value;
+  try { await navigator.clipboard.writeText(v); } catch (_) { document.getElementById('gen-link').select(); document.execCommand('copy'); }
+  document.getElementById('gen-copy').textContent = 'Link copiado!';
+});
+
+/* efeitos */
+const top_ = document.getElementById('top'), dock = document.getElementById('dock');
+const onScroll = () => {
+  top_.classList.toggle('solid', scrollY > 40);
+  dock.classList.toggle('on', scrollY > innerHeight * .9);
+  document.querySelectorAll('.px').forEach(img => {
+    const r = img.parentElement.getBoundingClientRect();
+    if (r.bottom > 0 && r.top < innerHeight) img.style.transform = 'translateY(' + (r.top * -.08) + 'px)';
+  });
+};
+addEventListener('scroll', onScroll, {passive: true}); onScroll();
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .1});
+document.querySelectorAll('.rv').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
