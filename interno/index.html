@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vila Del Rey Anexo · Material interno Pitchon</title>
+<meta name="robots" content="noindex,nofollow">
+<link rel="icon" href="../img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--verde:#14A586;--grafite:#2B2D34;--khaki:#E9E2D1;--papel:#F7F5F0;--txt:#33343A;--suave:#6B6B70;--linha:#E1DCCF}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Mulish,system-ui,sans-serif;color:var(--txt);background:var(--papel);font-size:16px;line-height:1.6}
+img{display:block;max-width:100%}
+a{color:var(--verde)}
+.pg{max-width:860px;margin:0 auto;padding:0 20px 60px}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0;border-bottom:1px solid var(--linha)}
+header .l{display:flex;align-items:center;gap:14px}
+header img.vd{height:54px}
+header img.pt{height:36px}
+header small{display:block;font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--suave)}
+header b{font-family:'Playfair Display',Georgia,serif;font-size:20px}
+nav{display:flex;flex-wrap:wrap;gap:8px;padding:16px 0}
+nav a{font-size:13px;font-weight:600;text-decoration:none;color:var(--grafite);background:#fff;border:1px solid var(--linha);padding:7px 12px;border-radius:99px}
+h2{font-family:'Playfair Display',Georgia,serif;font-size:26px;margin:46px 0 14px;color:var(--grafite)}
+h2 span{display:inline-block;width:10px;height:10px;background:var(--verde);transform:rotate(45deg);margin-right:12px;vertical-align:middle}
+.ficha{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--linha);border:1px solid var(--linha)}
+.ficha div{background:#fff;padding:14px 16px}
+.ficha dt{font-size:11px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+.ficha dd{font-weight:600;margin-top:2px}
+table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--linha)}
+th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--suave);background:var(--khaki)}
+td b{color:var(--grafite)}
+.pend{background:#fff;border:2px dashed var(--linha);padding:28px;text-align:center;color:var(--suave)}
+.pend b{display:block;color:var(--grafite);margin-bottom:4px}
+figure{background:#fff;border:1px solid var(--linha)}
+figure img{width:100%}
+figcaption{font-size:13px;color:var(--suave);padding:10px 14px}
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+details{background:#fff;border:1px solid var(--linha);margin-bottom:8px}
+summary{cursor:pointer;font-weight:700;padding:14px 16px;list-style:none;display:flex;justify-content:space-between;gap:12px}
+summary::after{content:"+";color:var(--verde);font-size:20px;line-height:1}
+details[open] summary::after{content:"–"}
+details p{padding:0 16px 16px;color:var(--txt)}
+ul.arg{list-style:none;background:#fff;border:1px solid var(--linha)}
+ul.arg li{padding:12px 16px 12px 40px;border-bottom:1px solid var(--linha);position:relative}
+ul.arg li:last-child{border-bottom:0}
+ul.arg li::before{content:"";position:absolute;left:18px;top:21px;width:8px;height:8px;background:var(--verde);transform:rotate(45deg)}
+.conf{display:inline-block;white-space:nowrap;align-self:center;font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;background:#FFF1D6;color:#8A5A00;padding:2px 7px;margin-left:6px;vertical-align:middle}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;font-weight:700;font-size:14px;text-decoration:none;padding:12px 18px;border-radius:99px;background:var(--verde);color:#fff;border:0;cursor:pointer;font-family:inherit}
+.btn.o{background:#fff;color:var(--grafite);border:1px solid var(--linha)}
+footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid var(--linha);padding-top:16px}
+@media (max-width:640px){.ficha,.duo{grid-template-columns:1fr} header img.vd{height:44px} h2{font-size:22px}}
+@media print{
+  nav,.noprint{display:none!important}
+  body{background:#fff;font-size:12px}
+  .pg{max-width:none;padding:0}
+  h2{margin-top:22px;break-after:avoid}
+  figure,table,.ficha,details{break-inside:avoid}
+  details>*:not(summary){display:block}
+  details p{display:block}
+  summary::after{content:""}
+}
+</style>
+</head>
+<body>
+<div class="pg">
+
+<header>
+  <div class="l">
+    <img class="vd" src="../img/vdra-logo.png" alt="Vila Del Rey Anexo">
+    <div><small>Material interno · Pitchon</small><b>Vila Del Rey Anexo</b></div>
+  </div>
+  <img class="pt" src="../img/pitchon.png" alt="Pitchon Imóveis">
+</header>
+
+<nav>
+  <a href="#ficha">Ficha</a><a href="#tabela">Tabela</a><a href="#lotes">Mapa dos lotes</a><a href="#local">Localização</a><a href="#perguntas">Perguntas</a><a href="#argumentos">Argumentos</a><a href="#links">Links</a>
+</nav>
+
+<h2 id="ficha"><span></span>Ficha rápida</h2>
+<dl class="ficha">
+  <div><dt>Produto</dt><dd>Lotes em condomínio fechado</dd></div>
+  <div><dt>Metragem</dt><dd>A partir de 1.000 m²</dd></div>
+  <div><dt>Onde</dt><dd>Vale do Mutuca, Nova Lima · Alameda Serra dos Órgãos</dd></div>
+  <div><dt>Acesso</dt><dd>MG-030 e BR-040, passando pelo Clube Campestre, antes do Viaduto da Mutuca</dd></div>
+  <div><dt>Pagamento</dt><dd>Direto com o loteador: 12x (correção IPCA), 24x ou 36x</dd></div>
+  <div><dt>Segurança</dt><dd>Portaria 24 horas</dd></div>
+  <div><dt>Infraestrutura</dt><dd>Asfalto, água e saneamento, iluminação, fibra ótica instalada</dd></div>
+  <div><dt>Vizinhança</dt><dd>Casas já construídas e novas casas em obras</dd></div>
+  <div><dt>Lazer ao lado</dt><dd>Clube Campestre, Clube Serra Del Rey e início da Trilha das Perdidas</dd></div>
+  <div><dt>Empreendedores</dt><dd>Família Brant, Paineiras Urbanização e MASA Urbanização</dd></div>
+</dl>
+
+<h2 id="tabela"><span></span>Tabela</h2>
+<div class="pend"><b>Tabela de valores e disponibilidade</b>Aguardando o arquivo atualizado do loteador.</div>
+
+<h2 id="lotes"><span></span>Mapa dos lotes</h2>
+<div class="pend"><b>Implantação com numeração das quadras e lotes</b>Aguardando o arquivo do loteador.</div>
+
+<h2 id="local"><span></span>Localização</h2>
+<div class="duo">
+  <figure><img src="../img/b_mapa.jpg" alt="Mapa de acesso do Vila Del Rey Anexo" loading="lazy"><figcaption>Acessos: MG-030, BR-040, Clube Campestre</figcaption></figure>
+  <figure><img src="../img/b_pinos.jpg" alt="Vista aérea com referências próximas" loading="lazy"><figcaption>Referências: Seis Pistas, Serena Mall, Santo Agostinho, Milton Campos</figcaption></figure>
+</div>
+<table style="margin-top:14px">
+  <tr><th>Referência</th><th>Tempo</th></tr>
+  <tr><td>Trilha das Perdidas</td><td><b>Começa no condomínio</b></td></tr>
+  <tr><td>Vila da Serra</td><td><b>5 min</b></td></tr>
+  <tr><td>Seis Pistas</td><td><b>5 min</b></td></tr>
+  <tr><td>BH Shopping</td><td><b>10 min</b></td></tr>
+  <tr><td>Serena Mall</td><td><b>8 min</b> (4 km pelo Google Maps)</td></tr>
+</table>
+<p class="noprint" style="margin-top:10px"><a href="https://www.google.com/maps?q=-20.0096453,-43.9411754" target="_blank" rel="noopener">Abrir a portaria no Google Maps →</a></p>
+
+<h2 id="perguntas"><span></span>Perguntas frequentes</h2>
+<details><summary>Qual o tamanho dos lotes?</summary><p>A partir de 1.000 m². A metragem exata de cada lote está na tabela.</p></details>
+<details><summary>Já dá para construir?</summary><p>Sim. O condomínio tem vias asfaltadas, água e saneamento, iluminação e fibra ótica instalada, e já tem casas prontas e outras em obra.</p></details>
+<details><summary>Como funciona o pagamento?</summary><p>Direto com o loteador, sem banco: 12x com correção pelo IPCA, ou parcelado em 24x ou 36x. Entrada e valores por lote na tabela.</p></details>
+<details><summary>É longe de BH?</summary><p>Não. Fica a 5 min do Vila da Serra e do Seis Pistas e a 10 min do BH Shopping, com acesso pela MG-030 e pela BR-040.</p></details>
+<details><summary>Tem segurança?</summary><p>Portaria 24 horas e condomínio fechado.</p></details>
+<details><summary>Quem são os empreendedores?</summary><p>Família Brant, Paineiras Urbanização e MASA Urbanização.</p></details>
+<details><summary>O que tem de lazer perto?</summary><p>Fica ao lado do Clube Campestre e do Clube Serra Del Rey, e é no condomínio que começa a Trilha das Perdidas, muito usada para mountain bike, corrida e caminhada.</p></details>
+<details><summary>Qual o valor da taxa de condomínio? <span class="conf">confirmar</span></summary><p>Confirmar o valor atual com o Rafael antes de passar ao cliente.</p></details>
+<details><summary>Os lotes são planos? <span class="conf">confirmar</span></summary><p>Varia de lote para lote, porque o terreno acompanha a encosta. Isso é o que garante a vista. Confirmar a topografia do lote específico antes da visita.</p></details>
+
+<h2 id="argumentos"><span></span>Argumentos de venda</h2>
+<ul class="arg">
+  <li><b>Última área residencial do Vale do Mutuca:</b> não tem mais terreno novo para lançar nessa região.</li>
+  <li><b>Endereço que já existe:</b> casas prontas e vizinhos morando. O cliente não compra uma promessa.</li>
+  <li><b>Perto de tudo:</b> 5 min do Vila da Serra e do Seis Pistas, sem atravessar BH.</li>
+  <li><b>Vista:</b> vista aberta para as montanhas e para o skyline do Vila da Serra.</li>
+  <li><b>Pagamento facilitado:</b> parcela direto com o loteador, sem financiamento bancário.</li>
+  <li><b>Estilo de vida:</b> trilha na porta e dois clubes ao lado. É o argumento para quem pedala, corre ou tem filhos.</li>
+</ul>
+
+<h2 id="links"><span></span>Links para o cliente</h2>
+<p style="margin-bottom:12px">Gere o seu link pessoal: o cliente vê a apresentação completa com o seu nome e o seu WhatsApp.</p>
+<div class="links noprint">
+  <a class="btn" href="../c/">Gerar meu link</a>
+  <button class="btn o" onclick="print()">Salvar em PDF</button>
+</div>
+
+<footer>Material de uso interno da equipe Pitchon Imóveis. Valores, condições e disponibilidade sujeitos a alteração: confirme antes de enviar ao cliente.</footer>
+</div>
+</body>
+</html>
