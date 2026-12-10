@@ -85,6 +85,9 @@ section{padding:140px 0}
 .hero .tagline{font-family:var(--display);font-size:clamp(20px,2.2vw,28px);letter-spacing:.08em;text-transform:uppercase;line-height:1.35}
 .hero .sub{margin-top:16px;max-width:520px;font-size:16px;opacity:.9}
 .hero .actions{margin-top:min(34px,3.5vh);display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.hero .scroll{position:absolute;left:50%;bottom:28px;z-index:2;width:1px;height:54px;background:rgba(255,255,255,.35);overflow:hidden}
+.hero .scroll span{position:absolute;left:0;top:-50%;width:1px;height:50%;background:#fff;animation:desce 2.2s ease-in-out infinite}
+@keyframes desce{to{top:100%}}
 .hero .foot{position:absolute;left:0;right:0;bottom:26px;z-index:2;display:flex;justify-content:space-between;padding:0 6vw;font-size:10px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.8)}
 
 /* manifesto */
@@ -138,6 +141,8 @@ section{padding:140px 0}
 .dist li:first-child{border-top:1px solid var(--line-l)}
 .dist li b{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:.06em;color:var(--paper)}
 .loc figure{position:relative}
+.mapa iframe{display:block;width:100%;aspect-ratio:5/4;border:0;filter:saturate(.85)}
+.mapa figcaption{margin-top:14px;font-size:10px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:rgba(242,237,227,.6)}
 .loc img{aspect-ratio:5/4;object-fit:cover;object-position:50% 100%;width:100%}
 
 /* condições */
@@ -197,8 +202,8 @@ footer .disc{margin-top:30px;max-width:860px;font-size:11px;line-height:1.7}
   .hero .sub{font-size:15px;line-height:1.6;margin-top:12px}
   .hero .actions{flex-direction:column;align-items:stretch;width:100%;max-width:320px;gap:12px}
   .hero .actions .btn{padding:16px 24px}
-  .hero .foot{display:none}
-  .loc img{aspect-ratio:4/3}
+  .hero .scroll{bottom:20px;height:40px}
+  .mapa iframe{aspect-ratio:1/1}
   .facts{grid-template-columns:1fr;gap:30px}
   .facts div{border-left:0}
   .inset{margin-top:70px;padding:0}
@@ -234,7 +239,7 @@ footer .disc{margin-top:30px;max-width:860px;font-size:11px;line-height:1.7}
 </header>
 
 <section class="hero">
-  <video autoplay muted loop playsinline preload="auto" poster="img/hero-v.jpg"><source src="img/hero-v.mp4" type="video/mp4"></video>
+  <video autoplay muted loop playsinline preload="auto" poster="img/hero-v2.jpg"><source src="img/hero-v2.mp4" type="video/mp4"></video>
   <div class="inner">
     <div class="lock rv">
       <small>Vila Del Rey</small>
@@ -243,13 +248,11 @@ footer .disc{margin-top:30px;max-width:860px;font-size:11px;line-height:1.7}
     </div>
     <div class="rule rv d1"></div>
     <p class="tagline rv d1">Viver no alto,<br>perto de tudo.</p>
-    <p class="sub rv d2">Lotes a partir de 1.000 m² entre a natureza e a cidade, a cinco minutos do Vila da Serra.</p>
     <div class="actions rv d2">
       <a class="btn fill js-wa" data-msg="info" href="#"><svg viewBox="0 0 32 32" fill="currentColor"><use href="#i-wa"/></svg>Fale comigo</a>
-      <a class="btn" href="#lugar">Conheça o lugar</a>
     </div>
   </div>
-  <div class="foot"><span>Imagens reais · Vila Del Rey Anexo</span><span>Nova Lima · MG</span></div>
+  <a class="scroll" href="#lugar" aria-label="Conheça o lugar"><span></span></a>
 </section>
 
 <section class="manifesto" id="lugar">
@@ -265,8 +268,8 @@ footer .disc{margin-top:30px;max-width:860px;font-size:11px;line-height:1.7}
     </div>
   </div>
   <figure class="inset rv">
-    <img src="img/h_rodovia.jpg" alt="Vista das montanhas com o Vila da Serra ao fundo" loading="lazy">
-    <p>Imagens reais · Nova Lima</p>
+    <img src="img/v_condominio3.jpg" alt="O condomínio com o Vila da Serra ao fundo" loading="lazy" style="object-position:50% 38%">
+    <p>O condomínio, com o Vila da Serra ao fundo</p>
   </figure>
 </section>
 
@@ -287,8 +290,7 @@ footer .disc{margin-top:30px;max-width:860px;font-size:11px;line-height:1.7}
     <a href="#localizacao"><img src="img/v_condominio3.jpg" alt="Condomínio com o Vila da Serra ao fundo" loading="lazy"><span>O condomínio</span></a>
     <a href="#localizacao"><img src="img/v_lotes.jpg" alt="Vista aérea dos lotes e casas" loading="lazy"><span>Os lotes</span></a>
     <a href="#localizacao"><img src="img/v_casa1.jpg" alt="Casa de alto padrão no condomínio" loading="lazy" style="object-position:30% 50%"><span>Arquitetura</span></a>
-    <a href="#localizacao"><img src="img/h_regiao.jpg" alt="Vale verde e acesso pela rodovia" loading="lazy"><span>A região</span></a>
-    <a href="#localizacao"><img src="img/h_cidade.jpg" alt="Acesso à cidade" loading="lazy"><span>Acesso</span></a>
+    <a href="#localizacao"><img src="img/v_vizinhanca.jpg" alt="Casas da vizinhança no condomínio" loading="lazy" style="object-position:50% 0%"><span>A vizinhança</span></a>
   </div>
   <div class="dots" id="dots"></div>
 </section>
@@ -306,7 +308,9 @@ footer .disc{margin-top:30px;max-width:860px;font-size:11px;line-height:1.7}
     <div>
       <div class="over rv">Localização</div>
       <h2 class="rv d1" style="margin-top:20px">A natureza ao redor.<br><em>A cidade ao lado.</em></h2>
+      <p class="txt rv d2" style="margin-top:24px">Em frente à Trilha das Perdidas, referência para quem pedala, corre e caminha em Nova Lima. E a poucos minutos do Vila da Serra.</p>
       <ul class="dist rv d2">
+        <li>Trilha das Perdidas<b>Em frente</b></li>
         <li>Vila da Serra<b>5 min</b></li>
         <li>Seis Pistas<b>5 min</b></li>
         <li>BH Shopping<b>5 min</b></li>
@@ -314,7 +318,10 @@ footer .disc{margin-top:30px;max-width:860px;font-size:11px;line-height:1.7}
         <li>MG-030 · BR-040<b>Acesso direto</b></li>
       </ul>
     </div>
-    <figure class="rv d1"><img src="img/h_cidade.jpg" alt="Skyline do Vila da Serra" loading="lazy"></figure>
+    <figure class="mapa rv d1">
+      <iframe src="https://maps.google.com/maps?q=-20.0096453,-43.9411754&amp;z=14&amp;t=k&amp;hl=pt-BR&amp;output=embed" title="Localização do Vila Del Rey Anexo" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+      <figcaption>Vila Del Rey Anexo · Alameda Serra dos Órgãos · Nova Lima</figcaption>
+    </figure>
   </div>
 </section>
 
