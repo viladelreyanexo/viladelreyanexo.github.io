@@ -34,6 +34,15 @@ table{width:100%;border-collapse:collapse;background:#fff;font-size:15px}
 th,td{text-align:left;padding:11px 14px;border-bottom:1px solid var(--linha)}
 th{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--suave);background:var(--khaki)}
 td b{color:var(--grafite)}
+.com{display:flex;align-items:center;gap:18px;background:var(--grafite);color:#fff;padding:18px 22px;margin-top:18px}
+.com>b{font-family:'Playfair Display',Georgia,serif;font-size:44px;line-height:1;color:#3FD3AE}
+.com strong{display:block;font-size:17px}
+.com div{font-size:14px;opacity:.85}
+.tw{max-height:none}
+.tab td,.tab th{white-space:nowrap}
+.tab td:nth-child(n+2),.tab th:nth-child(n+2){text-align:right}
+h3{font-size:15px;font-weight:700;margin:24px 0 8px;color:var(--grafite)}
+.nota{font-size:14px;color:var(--suave);margin:8px 0 12px}
 .pend{background:#fff;border:2px dashed var(--linha);padding:28px;text-align:center;color:var(--suave)}
 .pend b{display:block;color:var(--grafite);margin-bottom:4px}
 figure{background:#fff;border:1px solid var(--linha)}
@@ -54,7 +63,7 @@ ul.arg li::before{content:"";position:absolute;left:18px;top:21px;width:8px;heig
 .btn{display:inline-block;font-weight:700;font-size:14px;text-decoration:none;padding:12px 18px;border-radius:99px;background:var(--verde);color:#fff;border:0;cursor:pointer;font-family:inherit}
 .btn.o{background:#fff;color:var(--grafite);border:1px solid var(--linha)}
 footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid var(--linha);padding-top:16px}
-@media (max-width:640px){.ficha,.duo{grid-template-columns:1fr} header img.vd{height:44px} h2{font-size:22px}}
+@media (max-width:640px){.tab .h-frente{display:none} .tab td,.tab th{padding:10px 8px;font-size:14px} .tab td:nth-child(3),.tab th:nth-child(3){white-space:normal}.ficha,.duo{grid-template-columns:1fr} header img.vd{height:44px} h2{font-size:22px}}
 @media print{
   nav,.noprint{display:none!important}
   body{background:#fff;font-size:12px}
@@ -78,17 +87,19 @@ footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid va
   <img class="pt" src="../img/pitchon.png" alt="Pitchon Imóveis">
 </header>
 
+<div class="com"><b>6%</b><div><strong>Comissão do corretor</strong>Sobre o valor de venda do lote.</div></div>
+
 <nav>
   <a href="#ficha">Ficha</a><a href="#tabela">Tabela</a><a href="#lotes">Mapa dos lotes</a><a href="#local">Localização</a><a href="#perguntas">Perguntas</a><a href="#argumentos">Argumentos</a><a href="#links">Links</a>
 </nav>
 
 <h2 id="ficha"><span></span>Ficha rápida</h2>
 <dl class="ficha">
-  <div><dt>Produto</dt><dd>Lotes em condomínio fechado</dd></div>
-  <div><dt>Metragem</dt><dd>A partir de 1.000 m²</dd></div>
+  <div><dt>Valores</dt><dd>R$ 1.200.000 a R$ 1.500.000</dd></div>
+  <div><dt>Disponíveis</dt><dd>22 lotes, de 1.005 a 1.300 m²</dd></div>
   <div><dt>Onde</dt><dd>Vale do Mutuca, Nova Lima · Alameda Serra dos Órgãos</dd></div>
   <div><dt>Acesso</dt><dd>MG-030 e BR-040, passando pelo Clube Campestre, antes do Viaduto da Mutuca</dd></div>
-  <div><dt>Pagamento</dt><dd>Direto com o loteador: 12x (correção IPCA), 24x ou 36x</dd></div>
+  <div><dt>Pagamento</dt><dd>Direto com o loteador em 12x, 24x ou 36x, ou financiamento (ver tabela)</dd></div>
   <div><dt>Segurança</dt><dd>Portaria 24 horas</dd></div>
   <div><dt>Infraestrutura</dt><dd>Asfalto, água e saneamento, iluminação, fibra ótica instalada</dd></div>
   <div><dt>Vizinhança</dt><dd>Casas já construídas e novas casas em obras</dd></div>
@@ -97,10 +108,50 @@ footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid va
 </dl>
 
 <h2 id="tabela"><span></span>Tabela</h2>
-<div class="pend"><b>Tabela de valores e disponibilidade</b>Aguardando o arquivo atualizado do loteador.</div>
+<p class="nota">Valores sem reajuste. <b>Confirme a disponibilidade com o Rafael antes de oferecer ou fechar.</b></p>
+<div class="tw"><table class="tab">
+  <tr><th>Lote</th><th>Área</th><th>Frente</th><th>Valor</th></tr>
+  <tr><td><b>286B</b></td><td>1.114,65 m²</td><td>25,00 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>287B</b></td><td>1.010,50 m²</td><td>23,50 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>287C</b></td><td>1.071,70 m²</td><td>47,10 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>287E</b></td><td>1.214,87 m²</td><td>20,53 m</td><td><b>R$ 1.350.000</b></td></tr>
+  <tr><td><b>288A</b></td><td>1.014,43 m²</td><td>23,29 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>292B</b></td><td>1.005,52 m²</td><td>24,50 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>293A</b></td><td>1.034,92 m²</td><td>25,00 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>293B</b></td><td>1.115,08 m²</td><td>24,50 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>325A</b></td><td>1.073,72 m²</td><td>42,60 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>326A</b></td><td>1.128,49 m²</td><td>34,80 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>327A</b></td><td>1.016,36 m²</td><td>29,25 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>335A</b></td><td>1.023,02 m²</td><td>21,50 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>336A</b></td><td>1.008,59 m²</td><td>23,00 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>337A</b></td><td>1.031,10 m²</td><td>20,02 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>340A</b></td><td>1.029,04 m²</td><td>20,62 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>341A</b></td><td>1.018,44 m²</td><td>42,50 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>342A</b></td><td>1.011,70 m²</td><td>39,28 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>397A</b></td><td>1.005,96 m²</td><td>24,96 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>398B</b></td><td>1.300 m²</td><td>21,12 m</td><td><b>R$ 1.500.000</b></td></tr>
+  <tr><td><b>398C</b></td><td>1.016,74 m²</td><td>24,76 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>399B</b></td><td>1.015 m²</td><td>22,69 m</td><td><b>R$ 1.200.000</b></td></tr>
+  <tr><td><b>399C</b></td><td>1.050,26 m²</td><td>23,88 m</td><td><b>R$ 1.200.000</b></td></tr>
+</table></div>
+<h3>Formas de pagamento</h3>
+<ul class="arg">
+  <li><b>12x:</b> 20% de entrada + 80% em até 12 meses, corrigido pelo IPCA.</li>
+  <li><b>24x:</b> 20% de entrada + 80% em até 24 meses, IPCA + 0,86% a.m.</li>
+  <li><b>36x:</b> 30% de entrada + 70% em até 36 meses, IPCA + 0,86% a.m.</li>
+  <li><b>Financiamento bancário:</b> 30% de entrada + 70% pela financeira, quitado em até 90 dias da assinatura.</li>
+</ul>
+<h3>Exemplo: lote de R$ 1.200.000</h3>
+<table class="tab">
+  <tr><th>Plano</th><th>Entrada</th><th>Parcelas</th></tr>
+  <tr><td><b>12x</b></td><td>R$ 240.000</td><td>12x de R$ 80.000</td></tr>
+  <tr><td><b>24x</b></td><td>R$ 240.000</td><td>24x de R$ 40.000</td></tr>
+  <tr><td><b>36x</b></td><td>R$ 360.000</td><td>36x de R$ 23.333</td></tr>
+</table>
+<p class="nota">Parcelas sem a correção. O financiamento bancário depende da aprovação de crédito do comprador.</p>
 
 <h2 id="lotes"><span></span>Mapa dos lotes</h2>
-<div class="pend"><b>Implantação com numeração das quadras e lotes</b>Aguardando o arquivo do loteador.</div>
+<figure><a href="../img/planta-lotes.jpg" target="_blank"><img src="../img/planta-lotes.jpg" alt="Planta do Vila Del Rey Anexo com os lotes vendidos marcados" loading="lazy"></a><figcaption>Em vermelho, os lotes já vendidos. Toque na imagem para ampliar.</figcaption></figure>
 
 <h2 id="local"><span></span>Localização</h2>
 <div class="duo">
@@ -118,9 +169,10 @@ footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid va
 <p class="noprint" style="margin-top:10px"><a href="https://www.google.com/maps?q=-20.0096453,-43.9411754" target="_blank" rel="noopener">Abrir a portaria no Google Maps →</a></p>
 
 <h2 id="perguntas"><span></span>Perguntas frequentes</h2>
-<details><summary>Qual o tamanho dos lotes?</summary><p>A partir de 1.000 m². A metragem exata de cada lote está na tabela.</p></details>
+<details><summary>Qual o tamanho dos lotes?</summary><p>Os 22 lotes disponíveis têm de 1.005 a 1.300 m². A metragem e a frente de cada um estão na tabela.</p></details>
+<details><summary>Quanto custa?</summary><p>De R$ 1.200.000 a R$ 1.500.000. A maioria dos lotes está em R$ 1.200.000.</p></details>
 <details><summary>Já dá para construir?</summary><p>Sim. O condomínio tem vias asfaltadas, água e saneamento, iluminação e fibra ótica instalada, e já tem casas prontas e outras em obra.</p></details>
-<details><summary>Como funciona o pagamento?</summary><p>Direto com o loteador, sem banco: 12x com correção pelo IPCA, ou parcelado em 24x ou 36x. Entrada e valores por lote na tabela.</p></details>
+<details><summary>Como funciona o pagamento?</summary><p>Direto com o loteador, sem banco: 20% de entrada e o saldo em 12x (IPCA) ou 24x (IPCA + 0,86% a.m.), ou 30% de entrada e o saldo em 36x (IPCA + 0,86% a.m.). Também aceita financiamento bancário com 30% de entrada, desde que quitado em até 90 dias.</p></details>
 <details><summary>É longe de BH?</summary><p>Não. Fica a 5 min do Vila da Serra e do Seis Pistas e a 10 min do BH Shopping, com acesso pela MG-030 e pela BR-040.</p></details>
 <details><summary>Tem segurança?</summary><p>Portaria 24 horas e condomínio fechado.</p></details>
 <details><summary>Quem são os empreendedores?</summary><p>Família Brant, Paineiras Urbanização e MASA Urbanização.</p></details>
@@ -145,7 +197,7 @@ footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid va
   <button class="btn o" onclick="print()">Salvar em PDF</button>
 </div>
 
-<footer>Material de uso interno da equipe Pitchon Imóveis. Valores, condições e disponibilidade sujeitos a alteração: confirme antes de enviar ao cliente.</footer>
+<footer>Material de uso interno da equipe Pitchon Imóveis. Valores, condições e disponibilidade podem mudar sem aviso: confirme com o Rafael antes de fechar qualquer negócio.</footer>
 </div>
 </body>
 </html>
