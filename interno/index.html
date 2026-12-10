@@ -43,6 +43,10 @@ td b{color:var(--grafite)}
 .tab td:nth-child(n+2),.tab th:nth-child(n+2){text-align:right}
 h3{font-size:15px;font-weight:700;margin:24px 0 8px;color:var(--grafite)}
 .nota{font-size:14px;color:var(--suave);margin:8px 0 12px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.gal a{position:relative;display:block;text-decoration:none}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gal span{position:absolute;left:0;right:0;bottom:0;padding:18px 10px 8px;font-size:12px;font-weight:700;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.6))}
 .pend{background:#fff;border:2px dashed var(--linha);padding:28px;text-align:center;color:var(--suave)}
 .pend b{display:block;color:var(--grafite);margin-bottom:4px}
 figure{background:#fff;border:1px solid var(--linha)}
@@ -63,7 +67,7 @@ ul.arg li::before{content:"";position:absolute;left:18px;top:21px;width:8px;heig
 .btn{display:inline-block;font-weight:700;font-size:14px;text-decoration:none;padding:12px 18px;border-radius:99px;background:var(--verde);color:#fff;border:0;cursor:pointer;font-family:inherit}
 .btn.o{background:#fff;color:var(--grafite);border:1px solid var(--linha)}
 footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid var(--linha);padding-top:16px}
-@media (max-width:640px){.tab .h-frente{display:none} .tab td,.tab th{padding:10px 8px;font-size:14px} .tab td:nth-child(3),.tab th:nth-child(3){white-space:normal}.ficha,.duo{grid-template-columns:1fr} header img.vd{height:44px} h2{font-size:22px}}
+@media (max-width:640px){.gal{grid-template-columns:1fr 1fr} .tab .h-frente{display:none} .tab td,.tab th{padding:10px 8px;font-size:14px} .tab td:nth-child(3),.tab th:nth-child(3){white-space:normal}.ficha,.duo{grid-template-columns:1fr} header img.vd{height:44px} h2{font-size:22px}}
 @media print{
   nav,.noprint{display:none!important}
   body{background:#fff;font-size:12px}
@@ -90,7 +94,7 @@ footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid va
 <div class="com"><b>6%</b><div><strong>Comissão do corretor</strong>Sobre o valor de venda do lote.</div></div>
 
 <nav>
-  <a href="#ficha">Ficha</a><a href="#tabela">Tabela</a><a href="#lotes">Mapa dos lotes</a><a href="#local">Localização</a><a href="#perguntas">Perguntas</a><a href="#argumentos">Argumentos</a>
+  <a href="#ficha">Ficha</a><a href="#tabela">Tabela</a><a href="#lotes">Mapa dos lotes</a><a href="#fotos">Fotos</a><a href="#local">Localização</a><a href="#perguntas">Perguntas</a><a href="#argumentos">Argumentos</a>
 </nav>
 
 <h2 id="ficha"><span></span>Ficha rápida</h2>
@@ -100,7 +104,7 @@ footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid va
   <div><dt>Onde</dt><dd>Vale do Mutuca, Nova Lima · Alameda Serra dos Órgãos</dd></div>
   <div><dt>Acesso</dt><dd>MG-030 e BR-040, passando pelo Clube Campestre, antes do Viaduto da Mutuca</dd></div>
   <div><dt>Pagamento</dt><dd>Direto com o loteador em 12x, 24x ou 36x, ou financiamento (ver tabela)</dd></div>
-  <div><dt>Segurança</dt><dd>Portaria 24 horas</dd></div>
+  <div><dt>Segurança</dt><dd>Condomínio fechado, segurança armada 24h (Anjos da Guarda), guarita com identificação na entrada</dd></div>
   <div><dt>Infraestrutura</dt><dd>Asfalto, água e saneamento, iluminação, fibra ótica instalada</dd></div>
   <div><dt>Vizinhança</dt><dd>Casas já construídas e novas casas em obras</dd></div>
   <div><dt>Lazer ao lado</dt><dd>Clube Campestre, Clube Serra Del Rey e início da Trilha das Perdidas</dd></div>
@@ -153,6 +157,16 @@ footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid va
 <h2 id="lotes"><span></span>Mapa dos lotes</h2>
 <figure><a href="../img/planta-lotes.jpg" target="_blank"><img src="../img/planta-lotes.jpg" alt="Planta do Vila Del Rey Anexo com os lotes vendidos marcados" loading="lazy"></a><figcaption>Em vermelho, os lotes já vendidos. Toque na imagem para ampliar.</figcaption></figure>
 
+<h2 id="fotos"><span></span>Fotos</h2>
+<div class="gal">
+  <a href="../img/b_cidade.jpg" target="_blank"><img src="../img/mini/b_cidade.jpg" alt="Vista para a cidade" loading="lazy"><span>Vista para a cidade</span></a>
+  <a href="../img/b_montanhas.jpg" target="_blank"><img src="../img/mini/b_montanhas.jpg" alt="Vista para as montanhas" loading="lazy"><span>Vista para as montanhas</span></a>
+  <a href="../img/v_condominio3.jpg" target="_blank"><img src="../img/mini/v_condominio3.jpg" alt="Vila da Serra ao fundo" loading="lazy"><span>Vila da Serra ao fundo</span></a>
+  <a href="../img/b_aerea.jpg" target="_blank"><img src="../img/mini/b_aerea.jpg" alt="Vista aérea dos lotes" loading="lazy"><span>Vista aérea dos lotes</span></a>
+  <a href="../img/v_vizinhanca.jpg" target="_blank"><img src="../img/mini/v_vizinhanca.jpg" alt="Casas no condomínio" loading="lazy"><span>Casas no condomínio</span></a>
+  <a href="../img/b_rua.jpg" target="_blank"><img src="../img/mini/b_rua.jpg" alt="Rua do condomínio" loading="lazy"><span>Rua do condomínio</span></a>
+</div>
+
 <h2 id="local"><span></span>Localização</h2>
 <div class="duo">
   <figure><img src="../img/b_mapa.jpg" alt="Mapa de acesso do Vila Del Rey Anexo" loading="lazy"><figcaption>Acessos: MG-030, BR-040, Clube Campestre</figcaption></figure>
@@ -174,15 +188,16 @@ footer{margin-top:50px;font-size:12px;color:var(--suave);border-top:1px solid va
 <details><summary>Já dá para construir?</summary><p>Sim. O condomínio tem vias asfaltadas, água e saneamento, iluminação e fibra ótica instalada, e já tem casas prontas e outras em obra.</p></details>
 <details><summary>Como funciona o pagamento?</summary><p>Direto com o loteador, sem banco: 20% de entrada e o saldo em 12x (IPCA) ou 24x (IPCA + 0,86% a.m.), ou 30% de entrada e o saldo em 36x (IPCA + 0,86% a.m.). Também aceita financiamento bancário com 30% de entrada, desde que quitado em até 90 dias.</p></details>
 <details><summary>É longe de BH?</summary><p>Não. Fica a 5 min do Vila da Serra e do Seis Pistas e a 10 min do BH Shopping, com acesso pela MG-030 e pela BR-040.</p></details>
-<details><summary>Tem segurança?</summary><p>Portaria 24 horas e condomínio fechado.</p></details>
+<details><summary>Como é a segurança?</summary><p>Condomínio fechado com segurança armada 24 horas, feita pela Anjos da Guarda, e guarita com identificação de todos que entram.</p></details>
 <details><summary>Quem são os empreendedores?</summary><p>Família Brant, Paineiras Urbanização e MASA Urbanização.</p></details>
 <details><summary>O que tem de lazer perto?</summary><p>Fica ao lado do Clube Campestre e do Clube Serra Del Rey, e é no condomínio que começa a Trilha das Perdidas, muito usada para mountain bike, corrida e caminhada.</p></details>
-<details><summary>Qual o valor da taxa de condomínio? <span class="conf">confirmar</span></summary><p>Confirmar o valor atual com o Rafael antes de passar ao cliente.</p></details>
+<details><summary>Qual o valor da taxa de condomínio?</summary><p>Consulte o Rafael.</p></details>
 <details><summary>Os lotes são planos? <span class="conf">confirmar</span></summary><p>Varia de lote para lote, porque o terreno acompanha a encosta. Isso é o que garante a vista. Confirmar a topografia do lote específico antes da visita.</p></details>
 
 <h2 id="argumentos"><span></span>Argumentos de venda</h2>
 <ul class="arg">
   <li><b>Última área residencial do Vale do Mutuca:</b> não tem mais terreno novo para lançar nessa região.</li>
+  <li><b>Segurança de verdade:</b> condomínio fechado, segurança armada 24h (Anjos da Guarda) e guarita com identificação na entrada.</li>
   <li><b>Endereço que já existe:</b> casas prontas e vizinhos morando. O cliente não compra uma promessa.</li>
   <li><b>Perto de tudo:</b> 5 min do Vila da Serra e do Seis Pistas, sem atravessar BH.</li>
   <li><b>Vista:</b> vista aberta para as montanhas e para o skyline do Vila da Serra.</li>
