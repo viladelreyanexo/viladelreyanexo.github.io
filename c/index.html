@@ -11,126 +11,158 @@
 <meta property="og:image" content="https://viladelreyanexo.github.io/img/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta name="theme-color" content="#F7F4EE">
+<meta name="theme-color" content="#1E2A22">
 <base href="../">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@300;400;600&display=swap" rel="stylesheet">
 
 
 <style>
+/* Identidade VDRA: verde da mata, terra vermelha de Nova Lima, papel claro */
 :root{
-  --bg:#F7F4EE; --white:#FFFFFF; --sand:#EDE7DC; --stone:#8B8479; --ink:#2A2925; --soft:#5C5A54;
-  --olive:#8C7A45; --line:rgba(42,41,37,.14);
-  --serif:'Cormorant Garamond',Georgia,serif; --sans:Jost,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --paper:#F2EDE3; --paper2:#E8E1D3; --mata:#1E2A22; --mata2:#2C3B30; --musgo:#5E6B4F;
+  --terra:#9C5A36; --terra2:#B9774F; --ink:#24261F; --soft:#5F5D55; --mist:#D9DED4;
+  --line:rgba(36,38,31,.16); --line-l:rgba(242,237,227,.22);
+  --display:'Marcellus',Georgia,serif; --sans:Mulish,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+  --grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .22 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--bg);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:var(--sans);font-weight:300;color:var(--ink);background:var(--paper) var(--grain);font-size:17px;line-height:1.75;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 img,video{display:block;max-width:100%}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1320px;margin:0 auto;padding:0 6vw}
-.narrow{max-width:860px;margin:0 auto;padding:0 6vw;text-align:center}
-.over{font-size:11px;font-weight:400;letter-spacing:.38em;text-transform:uppercase;color:var(--stone)}
-h1,h2,h3{font-family:var(--serif);font-weight:300;line-height:1.08;letter-spacing:-.005em}
-h2{font-size:clamp(38px,5.2vw,68px)}
-em{font-style:italic}
-.txt{color:var(--soft);font-size:17px;max-width:520px}
-section{padding:150px 0}
+.wrap{max-width:1360px;margin:0 auto;padding:0 6vw}
+.narrow{max-width:820px;margin:0 auto;padding:0 6vw;text-align:center}
+.over{font-family:var(--sans);font-size:11px;font-weight:600;letter-spacing:.42em;text-transform:uppercase;color:var(--terra)}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1.12;text-transform:uppercase;letter-spacing:.06em}
+h2{font-size:clamp(28px,3.4vw,46px)}
+h2 em{font-style:normal;color:var(--terra)}
+.txt{color:var(--soft);font-size:17px;max-width:500px}
+section{padding:140px 0}
+.dark{background:var(--mata);color:var(--paper)}
+.dark .over{color:var(--terra2)}
+.dark h2 em{color:var(--terra2)}
+.dark .txt{color:rgba(242,237,227,.72)}
 
 /* links e botões */
-.link{display:inline-flex;align-items:center;gap:14px;font-size:12px;font-weight:400;letter-spacing:.3em;text-transform:uppercase;color:var(--ink);padding-bottom:8px;border-bottom:1px solid var(--ink);transition:gap .3s,color .3s,border-color .3s}
-.link:hover{gap:22px;color:var(--olive);border-color:var(--olive)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--sans);font-size:12px;font-weight:400;letter-spacing:.28em;text-transform:uppercase;padding:20px 34px;border:1px solid var(--ink);color:var(--ink);background:transparent;cursor:pointer;transition:all .3s}
-.btn:hover{background:var(--ink);color:var(--bg)}
-.btn.fill{background:var(--olive);border-color:var(--olive);color:#fff}
-.btn.fill:hover{background:var(--ink);border-color:var(--ink)}
+.link{display:inline-flex;align-items:center;gap:14px;font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;padding-bottom:8px;border-bottom:1px solid currentColor;transition:gap .3s,opacity .3s}
+.link:hover{gap:22px;opacity:.8}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;font-family:var(--sans);font-size:12px;font-weight:600;letter-spacing:.26em;text-transform:uppercase;padding:19px 34px;border:1px solid currentColor;border-radius:999px;color:inherit;background:transparent;cursor:pointer;transition:all .3s}
+.btn:hover{background:var(--paper);color:var(--mata);border-color:var(--paper)}
+.btn.fill{background:var(--terra);border-color:var(--terra);color:#fff}
+.btn.fill:hover{background:var(--terra2);border-color:var(--terra2);color:#fff}
 .btn svg{width:17px;height:17px}
 
-/* topo */
-.top{position:fixed;top:0;left:0;right:0;z-index:30;padding:26px 0;transition:all .4s}
-.top.solid{background:rgba(247,244,238,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:16px 0;box-shadow:0 1px 0 var(--line)}
-.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
-.mark{line-height:1}
-.mark b{display:block;font-family:var(--serif);font-weight:400;font-size:21px;letter-spacing:.2em}
-.mark span{font-size:9px;letter-spacing:.5em;text-transform:uppercase;color:var(--stone)}
-.menu{display:flex;gap:40px}
-.menu a{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);transition:color .3s}
-.menu a:hover{color:var(--ink)}
-.pitchon{justify-self:end;text-align:right;line-height:1}
-.pitchon img{height:46px;width:auto}
-.pitchon .wm{font-family:var(--serif);font-size:19px;letter-spacing:.32em;font-weight:400}
-.pitchon small{display:block;font-size:8px;letter-spacing:.55em;color:var(--stone);margin-top:5px}
+/* marca VDRA (em texto, troque pelo logo oficial se houver) */
+.mark{display:inline-flex;flex-direction:column;align-items:center;line-height:1;text-align:center}
+.mark small{font-family:var(--sans);text-transform:uppercase;font-size:9px;font-weight:600;letter-spacing:.62em;margin-right:-.62em}
+.mark b{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:.34em;margin:6px -.34em 0 0}
+.mark i{display:block;width:26px;height:1px;background:currentColor;opacity:.5;margin-top:8px}
 
-/* hero */
-.hero{padding:170px 0 0;text-align:center}
-.hero h1{font-size:clamp(50px,8.4vw,124px);margin:28px auto 0;max-width:1100px}
-.hero h1 em{color:var(--olive)}
-.hero .sub{margin:30px auto 0;color:var(--soft);max-width:540px;font-size:18px;padding:0 6vw}
-.hero .actions{margin-top:44px;display:flex;justify-content:center;gap:40px;flex-wrap:wrap}
-.band{margin-top:90px;padding:0 3vw}
-.band .media{position:relative;height:82vh;min-height:520px;overflow:hidden}
-.band video{width:100%;height:100%;object-fit:cover;object-position:50% 22%}
-.band .tag{position:absolute;left:28px;bottom:24px;color:#fff;font-size:10px;letter-spacing:.34em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.4)}
+/* topo */
+.top{position:fixed;top:0;left:0;right:0;z-index:30;padding:22px 0;color:#fff;transition:all .45s}
+.top.solid{background:rgba(242,237,227,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);padding:12px 0;color:var(--ink);box-shadow:0 1px 0 var(--line)}
+.top .wrap{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:20px}
+.top .mark b{font-size:19px}
+.menu{display:flex;gap:38px;justify-content:center}
+.menu a{font-size:11px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;opacity:.85;transition:opacity .3s}
+.menu a:hover{opacity:1}
+.top .mark{justify-self:start}
+.pitchon{justify-self:end;line-height:1}
+.pitchon img{height:44px;width:auto}
+
+/* hero em tela cheia */
+.hero{position:relative;height:100vh;height:100svh;min-height:600px;padding:0;color:#fff;overflow:hidden;background:var(--mata)}
+.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,22,18,.5) 0%,rgba(16,22,18,.22) 30%,rgba(16,22,18,.38) 62%,rgba(16,22,18,.82) 100%)}
+.hero .inner{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:110px 6vw 80px}
+.hero .lock small{display:block;text-transform:uppercase;font-size:12px;font-weight:600;letter-spacing:.7em;margin-right:-.7em}
+.hero .lock h1{font-size:clamp(60px,min(9vw,15vh),150px);letter-spacing:.16em;margin:10px -.16em 0 0;line-height:1;text-shadow:0 2px 30px rgba(0,0,0,.25)}
+.hero .lock span{display:block;font-size:11px;font-weight:600;letter-spacing:.6em;margin:16px -.6em 0 0;opacity:.9}
+.hero .rule{width:1px;height:min(46px,4vh);background:rgba(255,255,255,.55);margin:min(30px,3vh) auto}
+.hero .tagline{font-family:var(--display);font-size:clamp(20px,2.2vw,28px);letter-spacing:.08em;text-transform:uppercase;line-height:1.35}
+.hero .sub{margin-top:16px;max-width:520px;font-size:16px;opacity:.9}
+.hero .actions{margin-top:min(34px,3.5vh);display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
+.hero .foot{position:absolute;left:0;right:0;bottom:26px;z-index:2;display:flex;justify-content:space-between;padding:0 6vw;font-size:10px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:rgba(255,255,255,.8)}
 
 /* manifesto */
-.manifesto p.big{font-family:var(--serif);font-size:clamp(28px,3.4vw,44px);line-height:1.32;font-weight:300;color:var(--ink);margin-top:34px}
-.manifesto p.big em{color:var(--olive)}
-.facts{display:flex;justify-content:center;margin-top:80px;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.facts div{flex:1;padding:34px 20px;text-align:center;border-right:1px solid var(--line)}
-.facts div:last-child{border-right:0}
-.facts b{display:block;font-family:var(--serif);font-weight:300;font-size:38px;line-height:1.1}
-.facts span{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--stone)}
+.manifesto{text-align:center}
+.manifesto h2{margin-top:22px}
+.manifesto p.big{font-size:clamp(19px,1.7vw,23px);line-height:1.8;color:var(--soft);margin:30px auto 0;max-width:680px}
+.manifesto p.big em{font-style:normal;color:var(--ink);font-weight:400}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin:80px auto 0;max-width:1000px}
+.facts div{padding:10px 20px;text-align:center;border-left:1px solid var(--line)}
+.facts div:first-child{border-left:0}
+.facts b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(34px,3.4vw,48px);line-height:1.1;color:var(--mata)}
+.facts span{font-size:10.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--soft)}
+.inset{margin:100px auto 0;max-width:1180px;padding:0 6vw}
+.inset img{width:100%;aspect-ratio:16/8;object-fit:cover}
+.inset p{margin-top:14px;font-size:10px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;color:var(--soft);text-align:right}
 
-/* duas imagens */
-.duo{display:grid;grid-template-columns:7fr 5fr;gap:4vw;align-items:end}
-.duo figure:nth-child(2){margin-bottom:14vh}
-figure img{width:100%;object-fit:cover}
-.duo figure:first-child img{aspect-ratio:4/5}
-.duo figure:nth-child(2) img{aspect-ratio:3/4}
-figcaption{display:flex;justify-content:space-between;margin-top:16px;font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--stone)}
-.duo-txt{display:grid;grid-template-columns:5fr 7fr;gap:4vw;margin-bottom:90px;align-items:end}
+/* bloco dividido cor + foto */
+.split{padding:0;display:grid;grid-template-columns:5fr 6fr;min-height:92vh;background:var(--mist)}
+.split .tx{display:flex;flex-direction:column;justify-content:center;padding:110px 6vw 110px 8vw}
+.split .tx .txt{margin-top:26px}
+.split .ph{position:relative;overflow:hidden}
+.split .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.split .ph .lbl{position:absolute;left:28px;bottom:24px;color:#fff;font-size:10px;font-weight:600;letter-spacing:.34em;text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.5)}
+
+/* faixas inclinadas */
+.strip-h{text-align:center;padding:110px 0 56px}
+.strip{display:flex;height:76vh;min-height:520px;overflow:hidden;background:var(--mata)}
+.strip a{position:relative;flex:1;overflow:hidden;margin-left:-6vw;clip-path:polygon(6vw 0,100% 0,calc(100% - 6vw) 100%,0 100%);transition:flex .7s cubic-bezier(.2,.7,.2,1)}
+.strip a:first-child{margin-left:0;clip-path:polygon(0 0,100% 0,calc(100% - 6vw) 100%,0 100%)}
+.strip a:last-child{clip-path:polygon(6vw 0,100% 0,100% 100%,0 100%)}
+.strip a:hover{flex:1.7}
+.strip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s}
+.strip a:hover img{transform:scale(1.04)}
+.strip a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,22,18,.55),rgba(16,22,18,0) 40%)}
+.strip span{position:absolute;top:30px;left:0;right:0;z-index:2;text-align:center;color:#fff;font-family:var(--display);font-size:clamp(15px,1.3vw,19px);letter-spacing:.16em;text-transform:uppercase}
+.dots{display:none}
 
 /* imagem cheia */
-.full{position:relative;height:96vh;min-height:560px;overflow:hidden;padding:0}
+.full{position:relative;height:100vh;min-height:560px;overflow:hidden;padding:0}
 .full img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;will-change:transform}
-.full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(20,20,16,.55))}
-.full .cap{position:absolute;left:6vw;right:6vw;bottom:70px;z-index:2;color:#fff}
-.full h2{max-width:760px}
-.full .over{color:rgba(255,255,255,.8)}
+.full::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,22,18,.1) 40%,rgba(16,22,18,.7))}
+.full .cap{position:absolute;left:0;right:0;bottom:80px;z-index:2;color:#fff;text-align:center;padding:0 6vw}
+.full .over{color:rgba(255,255,255,.85)}
+.full h2{color:#fff}
+.full h2 em{color:#fff}
 
 /* localização */
-.loc{background:var(--white)}
 .loc .grid{display:grid;grid-template-columns:1fr 1fr;gap:7vw;align-items:center}
-.dist{list-style:none;margin-top:50px}
-.dist li{display:flex;justify-content:space-between;align-items:baseline;padding:22px 0;border-bottom:1px solid var(--line);font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--soft)}
-.dist li:first-child{border-top:1px solid var(--line)}
-.dist li b{font-family:var(--serif);font-weight:300;font-size:30px;letter-spacing:0;text-transform:none;color:var(--ink)}
-.loc img{aspect-ratio:4/5;object-fit:cover;object-position:50% 85%;width:100%}
+.dist{list-style:none;margin-top:46px}
+.dist li{display:flex;justify-content:space-between;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line-l);font-size:12px;font-weight:600;letter-spacing:.24em;text-transform:uppercase;color:rgba(242,237,227,.72)}
+.dist li:first-child{border-top:1px solid var(--line-l)}
+.dist li b{font-family:var(--display);font-weight:400;font-size:24px;letter-spacing:.06em;color:var(--paper)}
+.loc figure{position:relative}
+.loc img{aspect-ratio:5/4;object-fit:cover;object-position:50% 100%;width:100%}
 
 /* condições */
-.cond{background:var(--sand);text-align:center;padding:130px 0}
-.cond .row{display:flex;justify-content:center;gap:7vw;margin:60px 0 56px;flex-wrap:wrap}
-.cond .row div b{display:block;font-family:var(--serif);font-weight:300;font-size:64px;line-height:1}
-.cond .row div span{font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--stone)}
+.cond{background:var(--paper2) var(--grain);text-align:center;padding:130px 0}
+.cond .row{display:flex;justify-content:center;margin:60px auto 56px;max-width:760px}
+.cond .row div{flex:1;border-left:1px solid var(--line);padding:6px 10px}
+.cond .row div:first-child{border-left:0}
+.cond .row div b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(46px,5vw,66px);line-height:1;color:var(--terra)}
+.cond .row div span{font-size:10.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--soft)}
 
 /* contato */
-.contato{text-align:center}
-.contato h2 em{color:var(--olive)}
-.contato .who{margin-top:56px;display:inline-flex;flex-direction:column;align-items:center;gap:6px}
-.contato .who b{font-family:var(--serif);font-weight:400;font-size:28px}
-.contato .who span{font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--stone)}
+.contato{text-align:center;background:var(--mata2)}
+.contato .who{margin-top:50px;display:inline-flex;flex-direction:column;align-items:center;gap:8px}
+.contato .who b{font-family:var(--display);font-weight:400;font-size:28px;letter-spacing:.08em;text-transform:uppercase}
+.contato .who span{font-size:11px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:rgba(242,237,227,.65)}
 .contato .actions{margin-top:40px;display:flex;justify-content:center;gap:16px;flex-wrap:wrap}
 
-footer{border-top:1px solid var(--line);padding:56px 0 110px;font-size:12px;color:var(--stone)}
-footer .row{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
-footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
+footer{background:var(--mata);color:rgba(242,237,227,.6);padding:60px 0 110px;font-size:12px}
+footer .row{display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;color:var(--paper)}
+footer .disc{margin-top:30px;max-width:860px;font-size:11px;line-height:1.7}
 
 /* barra fixa no celular */
-.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(247,244,238,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .4s}
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:40;display:none;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(30,42,34,.96);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);color:#fff;transform:translateY(110%);transition:transform .4s}
 .dock.on{transform:none}
-.dock .btn{width:100%;padding:17px}
+.dock .btn{width:100%;padding:16px}
 
 /* entrada suave */
 .rv{opacity:0;transform:translateY(24px);transition:opacity 1.2s cubic-bezier(.2,.7,.2,1),transform 1.2s cubic-bezier(.2,.7,.2,1)}
@@ -139,36 +171,54 @@ footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
 @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none}}
 
 /* gerador (versão corretores) */
-.gen{position:fixed;inset:0;z-index:60;background:rgba(42,41,37,.55);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:18px;overflow:auto}
+.gen{position:fixed;inset:0;z-index:60;background:rgba(30,42,34,.6);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;padding:18px;overflow:auto}
 .gen[hidden]{display:none}
-.gen-box{background:var(--bg);padding:46px 40px;max-width:540px;width:100%}
-.gen-box h2{font-size:40px;margin:16px 0 12px}
-.gen-box label{display:block;font-size:10.5px;letter-spacing:.3em;text-transform:uppercase;color:var(--stone);margin-top:20px}
+.gen-box{background:var(--paper);padding:46px 40px;max-width:540px;width:100%;color:var(--ink)}
+.gen-box h2{font-size:28px;margin:16px 0 12px}
+.gen-box label{display:block;font-size:10.5px;font-weight:600;letter-spacing:.3em;text-transform:uppercase;color:var(--soft);margin-top:20px}
 .gen-box input{width:100%;margin-top:8px;padding:12px 0;border:0;border-bottom:1px solid var(--line);font:inherit;font-size:18px;background:transparent;border-radius:0}
-.gen-box input:focus{outline:0;border-color:var(--olive)}
+.gen-box input:focus{outline:0;border-color:var(--terra)}
 #gen-out{margin-top:26px}
 #gen-out input{font-size:13px;border:1px solid var(--line);padding:12px;background:#fff}
-.gen-box .btn{margin-top:14px;width:100%}
+.gen-box .btn{margin-top:14px;width:100%;color:var(--ink)}
+.gen-box .btn.fill{color:#fff}
 
 @media (max-width:900px){
   section{padding:100px 0}
   .menu{display:none}
   .top .wrap{grid-template-columns:1fr auto}
-  .mark b{font-size:17px}
-  .pitchon img{height:38px}
-  .hero{padding-top:140px}
-  .hero .actions{flex-direction:column;align-items:center;gap:26px}
-  .band{margin-top:60px;padding:0}
-  .band .media{height:78svh}
-  .facts{flex-direction:column}
-  .facts div{border-right:0;border-bottom:1px solid var(--line)}
-  .facts div:last-child{border-bottom:0}
-  .duo,.duo-txt,.loc .grid{grid-template-columns:1fr;gap:40px}
-  .duo-txt{margin-bottom:50px}
-  .duo figure:nth-child(2){margin-bottom:0;width:72%;margin-left:auto}
-  .full{height:80svh}
-  .full .cap{bottom:44px}
-  .cond .row{gap:40px}
+  .top .mark b{font-size:16px}
+  .pitchon img{height:36px}
+  .hero .inner{padding:90px 6vw 40px}
+  .hero .lock small{font-size:10px}
+  .hero .lock h1{font-size:clamp(52px,16vw,82px)}
+  .hero .lock span{font-size:9.5px;letter-spacing:.4em;margin-right:-.4em;line-height:1.8}
+  .hero .tagline{font-size:19px}
+  .hero .sub{font-size:15px;line-height:1.6;margin-top:12px}
+  .hero .actions{flex-direction:column;align-items:stretch;width:100%;max-width:320px;gap:12px}
+  .hero .actions .btn{padding:16px 24px}
+  .hero .foot{display:none}
+  .loc img{aspect-ratio:4/3}
+  .facts{grid-template-columns:1fr;gap:30px}
+  .facts div{border-left:0}
+  .inset{margin-top:70px;padding:0}
+  .inset img{aspect-ratio:4/3}
+  .inset p{padding:0 6vw}
+  .split{grid-template-columns:1fr;min-height:0}
+  .split .tx{padding:90px 6vw}
+  .split .ph{height:72svh}
+  .strip-h{padding:90px 0 40px}
+  .strip{height:68svh;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:10px;padding:0 6vw;background:transparent}
+  .strip::-webkit-scrollbar{display:none}
+  .strip a,.strip a:first-child,.strip a:last-child{flex:0 0 82%;margin:0;clip-path:none;scroll-snap-align:center}
+  .strip a:hover{flex:0 0 82%}
+  .dots{display:flex;justify-content:center;gap:8px;margin-top:22px}
+  .dots i{width:34px;height:2px;background:var(--line);transition:background .3s}
+  .dots i.on{background:var(--ink)}
+  .full{height:86svh}
+  .full .cap{bottom:50px}
+  .loc .grid{grid-template-columns:1fr;gap:50px}
+  .cond .row div b{font-size:44px}
   .dock{display:block}
 }
 </style>
@@ -177,26 +227,29 @@ footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
 
 <header class="top" id="top">
   <div class="wrap">
-    <a class="mark" href="#"><b>VILA DEL REY</b><span>Anexo · Nova Lima</span></a>
+    <a class="mark" href="#"><small>Vila Del Rey</small><b>ANEXO</b></a>
     <nav class="menu"><a href="#lugar">O lugar</a><a href="#localizacao">Localização</a><a href="#contato">Contato</a></nav>
     <div class="pitchon" id="pitchon-logo"><img src="img/pitchon.png" alt="Pitchon Imóveis"></div>
   </div>
 </header>
 
-<section class="hero" style="padding-bottom:0">
-  <div class="over rv">Condomínio fechado · Nova Lima · MG</div>
-  <h1 class="rv d1">Viver no alto,<br><em>perto de tudo.</em></h1>
-  <p class="sub rv d2">Lotes a partir de 1.000 m² entre a natureza e a cidade, a cinco minutos do Vila da Serra.</p>
-  <div class="actions rv d2">
-    <a class="link js-wa" data-msg="info" href="#">Fale comigo <span>→</span></a>
-    <a class="link" href="#lugar">Conheça o lugar <span>↓</span></a>
-  </div>
-  <div class="band rv">
-    <div class="media">
-      <video autoplay muted loop playsinline preload="auto" poster="img/hero-v.jpg"><source src="img/hero-v.mp4" type="video/mp4"></video>
-      <div class="tag">Imagens reais · Vila Del Rey Anexo</div>
+<section class="hero">
+  <video autoplay muted loop playsinline preload="auto" poster="img/hero-v.jpg"><source src="img/hero-v.mp4" type="video/mp4"></video>
+  <div class="inner">
+    <div class="lock rv">
+      <small>Vila Del Rey</small>
+      <h1>Anexo</h1>
+      <span>Condomínio fechado · Nova Lima · MG</span>
+    </div>
+    <div class="rule rv d1"></div>
+    <p class="tagline rv d1">Viver no alto,<br>perto de tudo.</p>
+    <p class="sub rv d2">Lotes a partir de 1.000 m² entre a natureza e a cidade, a cinco minutos do Vila da Serra.</p>
+    <div class="actions rv d2">
+      <a class="btn fill js-wa" data-msg="info" href="#"><svg viewBox="0 0 32 32" fill="currentColor"><use href="#i-wa"/></svg>Fale comigo</a>
+      <a class="btn" href="#lugar">Conheça o lugar</a>
     </div>
   </div>
+  <div class="foot"><span>Imagens reais · Vila Del Rey Anexo</span><span>Nova Lima · MG</span></div>
 </section>
 
 <section class="manifesto" id="lugar">
@@ -211,22 +264,36 @@ footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
       <div><b>24h</b><span>Portaria e segurança</span></div>
     </div>
   </div>
+  <figure class="inset rv">
+    <img src="img/h_rodovia.jpg" alt="Vista das montanhas com o Vila da Serra ao fundo" loading="lazy">
+    <p>Imagens reais · Nova Lima</p>
+  </figure>
 </section>
 
-<section style="padding-top:0">
-  <div class="wrap">
-    <div class="duo-txt">
-      <h2 class="rv">Vizinhança<br><em>consolidada.</em></h2>
-      <p class="txt rv d1">Casas de alto padrão já construídas e moradores vivendo no condomínio. Você não compra um projeto: escolhe o seu lugar num endereço que já existe.</p>
-    </div>
-    <div class="duo">
-      <figure class="rv"><img src="img/v_condominio3.jpg" alt="Condomínio com o Vila da Serra ao fundo" loading="lazy"><figcaption><span>O condomínio</span><span>01</span></figcaption></figure>
-      <figure class="rv d1"><img src="img/v_casa1.jpg" alt="Casa de alto padrão no condomínio" loading="lazy"><figcaption><span>Arquitetura</span><span>02</span></figcaption></figure>
-    </div>
+<section class="split">
+  <div class="tx">
+    <h2 class="rv">Vizinhança<br><em>consolidada.</em></h2>
+    <p class="txt rv d2">Casas de alto padrão já construídas e moradores vivendo no condomínio. Você não compra um projeto: escolhe o seu lugar num endereço que já existe.</p>
   </div>
+  <div class="ph"><img src="img/v_casa1.jpg" alt="Casa de alto padrão no condomínio" loading="lazy"><div class="lbl">Arquitetura</div></div>
 </section>
 
-<section class="full">
+<section style="padding:0">
+  <div class="strip-h narrow">
+    <div class="over rv">Imagens reais</div>
+    <h2 class="rv d1" style="margin-top:20px">O condomínio</h2>
+  </div>
+  <div class="strip" id="strip">
+    <a href="#localizacao"><img src="img/v_condominio3.jpg" alt="Condomínio com o Vila da Serra ao fundo" loading="lazy"><span>O condomínio</span></a>
+    <a href="#localizacao"><img src="img/v_lotes.jpg" alt="Vista aérea dos lotes e casas" loading="lazy"><span>Os lotes</span></a>
+    <a href="#localizacao"><img src="img/v_casa1.jpg" alt="Casa de alto padrão no condomínio" loading="lazy" style="object-position:30% 50%"><span>Arquitetura</span></a>
+    <a href="#localizacao"><img src="img/h_regiao.jpg" alt="Vale verde e acesso pela rodovia" loading="lazy"><span>A região</span></a>
+    <a href="#localizacao"><img src="img/h_cidade.jpg" alt="Acesso à cidade" loading="lazy"><span>Acesso</span></a>
+  </div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section class="full" style="margin-top:140px">
   <img class="px" src="img/v_lotes.jpg" alt="Vista aérea dos lotes e casas" loading="lazy">
   <div class="cap">
     <div class="over rv">Lotes a partir de 1.000 m²</div>
@@ -234,7 +301,7 @@ footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
   </div>
 </section>
 
-<section class="loc" id="localizacao">
+<section class="loc dark" id="localizacao">
   <div class="wrap grid">
     <div>
       <div class="over rv">Localização</div>
@@ -247,7 +314,7 @@ footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
         <li>MG-030 · BR-040<b>Acesso direto</b></li>
       </ul>
     </div>
-    <img class="rv d1" src="img/h_cidade.jpg" alt="Skyline do Vila da Serra" loading="lazy">
+    <figure class="rv d1"><img src="img/h_cidade.jpg" alt="Skyline do Vila da Serra" loading="lazy"></figure>
   </div>
 </section>
 
@@ -264,7 +331,7 @@ footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
   </div>
 </section>
 
-<section class="contato" id="contato">
+<section class="contato dark" id="contato">
   <div class="narrow">
     <div class="over rv">Contato</div>
     <h2 class="rv d1" style="margin-top:20px">Fale comigo direto.<br><em>Te passo todas as informações.</em></h2>
@@ -280,7 +347,7 @@ footer .disc{margin-top:26px;max-width:860px;font-size:11px;line-height:1.7}
 <footer>
   <div class="wrap">
     <div class="row">
-      <div class="mark"><b>VILA DEL REY</b><span>Anexo · Nova Lima</span></div>
+      <div class="mark"><small>Vila Del Rey</small><b>ANEXO</b><i></i></div>
       <div class="pitchon" id="pitchon-logo2"><img src="img/pitchon.png" alt="Pitchon Imóveis"></div>
     </div>
     <p class="disc">Imagens reais do empreendimento, de caráter ilustrativo. Valores, condições e disponibilidade sujeitos a alteração e confirmados no atendimento. Este não é o site oficial do empreendimento.</p>
@@ -380,6 +447,15 @@ const onScroll = () => {
   });
 };
 addEventListener('scroll', onScroll, {passive: true}); onScroll();
+
+/* paginação das faixas no celular */
+const strip = document.getElementById('strip'), dots = document.getElementById('dots');
+[...strip.children].forEach(() => dots.appendChild(document.createElement('i')));
+const marca = () => {
+  const i = Math.round(strip.scrollLeft / (strip.children[1].offsetLeft - strip.children[0].offsetLeft || 1));
+  [...dots.children].forEach((d, k) => d.classList.toggle('on', k === Math.min(i, dots.children.length - 1)));
+};
+strip.addEventListener('scroll', marca, {passive: true}); marca();
 const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), {threshold: .1});
 document.querySelectorAll('.rv').forEach(el => io.observe(el));
 </script>
